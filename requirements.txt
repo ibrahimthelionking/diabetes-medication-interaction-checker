@@ -1,0 +1,3 @@
+streamlit
+crewai[litellm,tools]
+nest-asyncio
